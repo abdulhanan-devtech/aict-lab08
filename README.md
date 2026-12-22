@@ -1,6 +1,6 @@
 # AICT Lab 8 - Git and GitHub
 
-Student: Abdul hanan (Section A)
+Student: Abdul hanan (BSAI FALL 2026)
 Section: BSAI FALL 2026
 
 ## About
